@@ -8,3 +8,6 @@
 - Inspect release archives before publishing a versioned release.
 
 The public repository is an initial analytical implementation, not a full release of the input archive.
+
+## Verified baseline and remaining scope
+All three quality workflows passed on 642cee37a695561404d83bc0b4afdd4f028a369b; 10 tests passed and the audit found no known vulnerabilities. This does not establish native GitHub alert status or final tag readiness. The proposed v0.1.0 candidate excludes original archive contents. A full v1.0.0 remains blocked by source/data provenance and unfinished functionality. Pages activation, live browser tests, final branch cleanup, final commit checks and archive review are still pending.
