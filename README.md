@@ -100,6 +100,10 @@ annual_changes = changes(data)
 
 The returned tidy data preserves one row per economy-year, including missing values. Coverage counts reflect reporting observations rather than imputations.
 
+## Local research notebook
+
+Open [the independently developed notebook](notebooks/carbon_atlas_local_analysis.ipynb) with Jupyter after supplying a compatible authorized local CSV. It reproduces six analytical views using the repository API without embedding the dataset or stored outputs. Set CARBON_ATLAS_CSV to override the local path. The notebook smoke test executes on fictional inputs; review its CI result before release.
+
 ## Interactive demonstration
 
 ```bash
@@ -155,7 +159,7 @@ Before release, verify browser behavior at mobile and desktop sizes, review depe
 
 ## Development status
 
-This is an unreleased analytical implementation. Real-data notebook integration, verified geographic visualization, final browser testing and GitHub Pages publication are pending. The original source notebook, raw dataset and derived exports remain outside the public repository until their permissions are confirmed.
+This is an unreleased analytical implementation. A new local-input notebook is available; its smoke-test result and the original notebook's redistribution permissions remain pending. Verified geographic visualization, final browser testing and GitHub Pages publication are pending. The original source notebook, raw dataset and derived exports remain outside the public repository until their permissions are confirmed.
 
 ## License
 
