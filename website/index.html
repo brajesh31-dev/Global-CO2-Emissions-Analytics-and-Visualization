@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a demonstration of historical per-capita emissions analytics with year filters, comparisons and data-quality indicators.">
+<meta name="robots" content="noindex">
+<title>Carbon Atlas | Analytics demonstration</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="./">CARBON / ATLAS</a><span>Environmental analytics · Demo</span></header>
+<main id="main">
+<section class="hero"><p class="eyebrow">ANALYTICS LAB / 1990–2019</p><h1>Explore emissions over time.</h1><p>Compare illustrative economies, discover patterns and understand data coverage.</p><p class="notice"><strong>Fictional demonstration:</strong> All values and economy names below are synthetic. They are not measured emissions or policy evidence.</p></section>
+<section aria-labelledby="controls-title"><h2 id="controls-title">Explore the data</h2><div class="controls"><label>Year <select id="year"></select></label><label>Region <select id="region"></select></label><label>Search economy <input id="search" type="search" placeholder="Search fictional names"></label></div></section>
+<div class="stats"><article><h2>Reporting economies</h2><strong id="count">—</strong></article><article><h2>Unweighted mean</h2><strong id="mean">—</strong><small>Illustrative tons per person</small></article><article><h2>Coverage</h2><strong id="coverage">—</strong></article></div>
+<section class="panel"><h2>Historical trend</h2><p>Unweighted mean for the current region and search selection.</p><div id="chart"></div><details><summary>View trend data</summary><table><thead><tr><th scope="col">Year</th><th scope="col">Mean</th><th scope="col">Observed</th></tr></thead><tbody id="trend-table"></tbody></table></details></section>
+<section class="panel"><h2>Compare two economies</h2><div class="controls"><label>Economy A <select id="a"></select></label><label>Economy B <select id="b"></select></label></div><p id="comparison" aria-live="polite"></p></section>
+<section class="panel"><h2>Selected-year leaderboard</h2><p id="status" role="status"></p><button id="export" type="button">Export fictional selection (CSV)</button><div class="table-wrap"><table><thead><tr><th scope="col">Economy</th><th scope="col">Region</th><th scope="col">Per-capita value</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><h2>Methodology and limits</h2><p>Missing data are excluded from means and rankings, not replaced with zero. The mean is not population weighted and cannot represent global totals. The demo uses deterministic fictional records and does not load the original dataset.</p></section>
+</main><footer>Carbon Atlas · Research and visualization demonstration</footer>
+</body></html>
