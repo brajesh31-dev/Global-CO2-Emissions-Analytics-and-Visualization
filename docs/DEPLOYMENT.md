@@ -17,3 +17,6 @@ Before enabling Pages, verify the intended publication scope, the contents of th
 
 ## Release verification
 Confirm successful Pages build and deployment, then check the actual public URL on desktop and mobile. Verify relative assets under the repository subpath. Record the final commit, run IDs, URL and limitations. Keep noindex until indexing is explicitly appropriate.
+
+## Prepared manual workflow
+The workflow `.github/workflows/pages.yml` requires an explicit `confirm_scope` input on main. Enable GitHub Actions as the Pages source in repository settings before dispatch. The verification job runs tests, audit and Chromium checks before copying only index.html, styles.css and app.js to the artifact, with indexing disabled. It does not publish the raw data, original notebook or research outputs. The workflow has been prepared, not dispatched or verified. Do not claim a live site until deployment and live browser tests pass.
