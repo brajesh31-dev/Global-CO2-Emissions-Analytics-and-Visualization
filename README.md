@@ -128,7 +128,7 @@ requirements.txt     Python dependencies
 
 ## Testing and quality
 
-The GitHub Actions workflow runs Python regression tests, Python compilation checks and JavaScript syntax validation. Tests use fictional fixtures without requiring the original data. The CI badge reports workflow status; it does not certify scientific validity, accessibility or deployment.
+GitHub Actions runs Python regression tests, Python compilation checks and JavaScript syntax validation. Additional workflows attempt Chromium desktop/mobile regression checks and dependency auditing. Their outcomes must be checked independently. Tests use fictional fixtures without requiring the original data. The CI badge reports workflow status; it does not certify scientific validity, accessibility or deployment.
 
 Before release, verify browser behavior at mobile and desktop sizes, review dependency alerts, confirm data provenance, inspect archive contents and verify the exact tagged commit. See [testing](docs/TESTING.md) and [accessibility](ACCESSIBILITY.md).
 
@@ -139,6 +139,9 @@ Before release, verify browser behavior at mobile and desktop sizes, review depe
 | [Architecture](docs/ARCHITECTURE.md) | Research and browser layers |
 | [Methodology](docs/METHODOLOGY.md) | Units, aggregation and limitations |
 | [Testing](docs/TESTING.md) | Regression and release checks |
+| [Development](docs/DEVELOPMENT.md) | Local environment and engineering workflow |
+| [Deployment](docs/DEPLOYMENT.md) | GitHub Pages and publication checks |
+| [Python API reference](docs/API-REFERENCE.md) | Analytical functions and contracts |
 | [Licensing](docs/LICENSING.md) | Software and data boundaries |
 | [Data setup](data/README.md) | Local authorized input |
 | [Web preview](website/README.md) | Browser demonstration |
