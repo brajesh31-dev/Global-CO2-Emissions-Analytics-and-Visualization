@@ -156,10 +156,11 @@ Before release, verify browser behavior at mobile and desktop sizes, review depe
 | [Roadmap](ROADMAP.md) | Pending milestones |
 | [Changelog](CHANGELOG.md) | Unreleased changes |
 | [Release gates](docs/RELEASE-BLOCKERS.md) | Required publication checks |
+| [Draft release notes](RELEASE_NOTES.md) | Candidate scope and verified baseline |
 
 ## Development status
 
-This is an unreleased analytical implementation. A new local-input notebook is available; its smoke-test result and the original notebook's redistribution permissions remain pending. Verified geographic visualization, final browser testing and GitHub Pages publication are pending. The original source notebook, raw dataset and derived exports remain outside the public repository until their permissions are confirmed.
+This is an unreleased analytical implementation. A new local-input notebook is available; its fictional-input smoke test passed on commit 642cee37a695561404d83bc0b4afdd4f028a369b. The original notebook's redistribution permissions remain pending. Verified geographic visualization, final browser testing and GitHub Pages publication are pending. The original source notebook, raw dataset and derived exports remain outside the public repository until their permissions are confirmed.
 
 ## License
 
