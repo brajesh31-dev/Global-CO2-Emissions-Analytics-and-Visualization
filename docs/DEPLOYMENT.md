@@ -1,7 +1,7 @@
 # Deployment guide
 
 ## Supported target
-GitHub Pages is the intended static deployment target. It can serve HTML, CSS and JavaScript but cannot execute Python or Jupyter. The website currently uses fictional records only. There is no live deployment claim.
+The [live Carbon Atlas demo](https://brajesh31-dev.github.io/Global-CO2-Emissions-Analytics-and-Visualization/) uses fictional records only and retains noindex. The existing dashboard was observed loading and filtering correctly. GitHub Pages serves static HTML, CSS and JavaScript, not Python or Jupyter. This observation does not establish that the current source commit has been deployed.
 
 ## Local preview
 From the repository root run:
