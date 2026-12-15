@@ -21,3 +21,14 @@ Use Ubuntu 24.04 for the pinned Playwright environment. Do not treat a passed sy
 
 ## Changes and review
 Keep commits focused, preserve historical commits and review dependency updates for compatibility. Update user-facing documentation when behavior changes. Do not introduce the supplied notebook, data, or derived exports without documented redistribution permission.
+
+
+## Dependency update decisions
+
+The test fixtures and notebook use fictional records. A green test on them
+confirms supported behavior in the demo and review harness, not parity with
+an uncleared source dataset. Keep the supported pandas 2.x range for
+routine maintenance. Before raising the minimum to pandas 3.x, compare
+missing-value handling, country codes, output dtypes and notebook tables
+with an approved representative fixture. Use a separate, reviewed change
+if the major upgrade is required.
