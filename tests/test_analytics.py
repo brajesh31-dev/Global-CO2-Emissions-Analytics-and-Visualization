@@ -53,3 +53,19 @@ def test_negative(csv):
     raw.to_csv(csv, index=False)
     with pytest.raises(ValueError, match='Invalid emissions'):
         load_data(csv)
+
+
+def test_preserve_text_identifiers(csv):
+    raw = pd.read_csv(csv)
+    raw["country_code"] = ["001", "002"]
+    raw.to_csv(csv, index=False)
+    assert load_data(csv).country_code.drop_duplicates().tolist() == ["001", "002"]
+
+
+@pytest.mark.parametrize("codes", [["AAA", " AAA "], ["AAA", "   "]])
+def test_reject_empty_or_duplicate_normalized_codes(csv, codes):
+    raw = pd.read_csv(csv)
+    raw["country_code"] = codes
+    raw.to_csv(csv, index=False)
+    with pytest.raises(ValueError, match="Missing metadata or duplicate country code"):
+        load_data(csv)
