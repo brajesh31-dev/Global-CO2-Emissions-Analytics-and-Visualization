@@ -8,3 +8,13 @@ Serve `website/` on localhost. Verify year selection, region filtering, search, 
 
 ## Release gates
 Check exact commit CI status, browser console, accessibility findings, dependency audits, source archive contents and deployment URL. Record actual outcomes and any limitations. A passing local test on a different revision does not establish final CI success.
+
+
+## Publication-boundary regression
+
+The same browser test can build the fictional Pages artifact or inspect the
+live project subpath after an approved deployment. Both paths compare all
+four served files byte-for-byte, require the fictional-data and indexing
+notices, reject outside requests, and exercise selection, comparison and CSV
+export at desktop and narrow widths. The notebook test uses synthetic rows;
+it does not download the original dataset or persist notebook outputs.
