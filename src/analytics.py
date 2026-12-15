@@ -10,18 +10,20 @@ RAW = Path(__file__).resolve().parents[1] / 'data/raw/CO2_emission.csv'
 
 def load_data(path=RAW):
     """Validate the expected schema and preserve missing observations."""
-    frame = pd.read_csv(path, encoding='utf-8-sig')
+    frame = pd.read_csv(path, encoding='utf-8-sig', dtype={column: 'string' for column in KEYS})
     cols = [str(y) for y in YEARS]
     required = KEYS + cols
     if set(frame.columns) - set(required + ['2019.1']) or not set(required).issubset(frame.columns):
         raise ValueError('Unexpected dataset schema')
     if '2019.1' in frame and not frame['2019'].equals(frame['2019.1']):
         raise ValueError('Conflicting duplicate year')
-    if frame[KEYS].isna().any().any() or frame.country_code.duplicated().any():
+    metadata = frame[KEYS].apply(lambda column: column.str.strip())
+    if metadata.isna().any().any() or metadata.eq('').any().any() or metadata.country_code.duplicated().any():
         raise ValueError('Missing metadata or duplicate country code')
-    if not frame['Indicator Name'].eq(UNIT).all():
+    if not metadata['Indicator Name'].eq(UNIT).all():
         raise ValueError('Unexpected indicator or unit')
     frame = frame[required].copy()
+    frame[KEYS] = metadata
     frame[cols] = frame[cols].apply(pd.to_numeric, errors='raise')
     if (frame[cols] < 0).any().any() or np.isinf(frame[cols]).any().any():
         raise ValueError('Invalid emissions value')
