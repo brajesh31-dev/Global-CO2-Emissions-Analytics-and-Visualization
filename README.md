@@ -842,7 +842,7 @@ See [deployment guide](docs/DEPLOYMENT.md). The expected repository project URL 
 
 **Can the notebook execute on GitHub Pages?** No. GitHub Pages serves static files and does not provide a Python kernel.
 
-**Is the project already released?** No. A draft v0.1.0 candidate is documented, but no stable release is published. The fictional-only Pages demonstration is live and is not a source/data release.
+**Is the project already released?** A [v0.1.0 fictional analytics prerelease](https://github.com/brajesh31-dev/Global-CO2-Emissions-Analytics-and-Visualization/releases/tag/v0.1.0) is available. There is no stable release of the supplied notebook or dataset. The fictional-only Pages site is a separate demonstration.
 
 **Can I redistribute the original dataset under MIT?** The repository software license does not grant rights to the external dataset. Establish its actual source terms first.
 
