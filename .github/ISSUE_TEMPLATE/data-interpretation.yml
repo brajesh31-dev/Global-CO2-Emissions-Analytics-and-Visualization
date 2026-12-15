@@ -1,0 +1,28 @@
+name: Data interpretation or coverage issue
+description: Report an incorrect calculation, label, or missing-value treatment
+title: "[Methodology] "
+body:
+  - type: dropdown
+    id: path
+    attributes:
+      label: Affected path
+      options:
+        - Public fictional dashboard
+        - Local Python research with a fictional fixture
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Selected year, filter, unit and observation count
+      description: Give the expected result, the actual result, and the denominator. Distinguish zero from unavailable values.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Smallest safe reproduction
+      description: Link the public fictional example or paste a few fictional rows. Do not share the supplied archive, real dataset, or private notebook output.
+    validations:
+      required: true
